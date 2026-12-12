@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+node_modules
+web/node_modules
+web/dist
+data/*.duckdb*
+.env
+logs
+*.log
+*.pid
