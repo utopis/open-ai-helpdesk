@@ -20,6 +20,8 @@ Stop paying per-ticket tiers and per-resolution AI fees just to answer WISMO que
 
 ## Option 1 · 1-Prompt Setup (Claude Code / Antigravity / Cursor) — Fastest
 
+This repo includes built-in **[`SKILL.md`](./SKILL.md)** and **[`CLAUDE.md`](./CLAUDE.md)** files so AI coding agents can boot the server, connect Shopify & OpenAI/Ollama keys, configure macros and ad-comment rules, and triage tickets directly against the local REST API.
+
 Paste this single prompt into Claude Code, Antigravity, or Cursor:
 
 > *"Clone `https://github.com/utopis/open-ai-helpdesk`, run `./start.sh`, wait until `/api/health` responds on port 8110, and give me the local URL so I can open the inbox and connect my Shopify & AI keys."*
@@ -129,6 +131,20 @@ Support ops shouldn't eat your contribution margin. Inside the **[AI Commerce Co
 👉 **[Join the AI Commerce Community →](https://ai-commerce-community.up.railway.app)**
 
 ---
+
+---
+
+## Unlock All 13+ Free E-Commerce Repos & Private AI Agent Skills
+
+This tool is just **1 of 13+ open-source e-commerce SaaS replacements** built by the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** — covering Creative Analytics, 1st-Party Attribution, Store & Meta Ad Spy, GEO/SEO AI Search, AI Ad Ripper, Creator CRM, Landing Page Builder, MMM Budget Planner, Server-Side Tracking, AI Helpdesk, LTV Cohorts, AI Shopping Agent, and SMS Commerce.
+
+Inside the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** you get:
+- **Every free & member-only e-commerce repo** in one place (with `SKILL.md` agent setups for Claude Code, Antigravity & Cursor)
+- **Private agentic ad-creation, AI B-roll, and one-shot creative workflows**
+- **50%+ off frontier AI models** and 40+ 8- and 9-figure operators sharing what is working right now
+
+👉 **[Join the AI Commerce Community for all our other repos →](https://ai-commerce-community.up.railway.app)**
+
 
 ## License & Attribution
 

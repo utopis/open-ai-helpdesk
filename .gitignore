@@ -18,6 +18,8 @@ npm-debug.log*
 data/*.duckdb*
 data/*.db*
 *.duckdb*
+*.db
+*.sqlite*
 
 # Secrets & environment
 .env
